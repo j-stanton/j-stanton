@@ -11,8 +11,6 @@ I'm a data engineer in South Africa
 ### Stuff I use
 
 - **ML and AI:** Python, PyTorch, TensorFlow/Keras, scikit-learn, LightGBM, TimesFM
-- **Data:** [your day-to-day data tools, e.g. SQL, Spark, Airflow]
-- **Research:** R, Slurm, Jupyter
 - **Web:** JavaScript, Vue 3, React
 - **Once upon a time:** C++
 
