@@ -1,6 +1,6 @@
 ## Hey, I'm James 👋
 
-I'm a data engineer in South Africa
+I'm a data engineer in South Africa, working my way into AI engineering.
 
 ### What I've been up to
 
@@ -28,11 +28,11 @@ Squashed 2022-23 NBA player stats down to two dimensions with an autoencoder, th
 
 A small PyTorch neural net that predicts heart disease from 918 patient records, plus experiments tuning batch size, epochs and learning rate.
 
-**[terra (GenoQuiz)](https://github.com/j-stanton/terra)**
+**[terra (GenoQuiz)](https://github.com/j-stanton/terra)** · [play it](https://j-stanton.github.io/terra/)
 
-A geography quiz app with four game modes (map, capitals, flags and languages), built with Vue 3 and the REST Countries API.
+Nine geography games in one Vue 3 app, from a daily mystery-outline puzzle to Border Hop, where you cross the world one land border at a time. It all runs in the browser, with tests for the game logic and automatic deploys to GitHub Pages.
 
 ### Cooking right now
 
-- **F1 Bot:**
-- **South Africa Monitor:**
+- **F1 Bot**
+- **South Africa Monitor**
