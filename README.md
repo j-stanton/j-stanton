@@ -40,3 +40,7 @@ Nine geography games in one Vue 3 app, from a daily mystery-outline puzzle to Bo
 ### Cooking right now
 
 - **South Africa Monitor**
+
+### Say hi
+
+- **LinkedIn:** [james-stanton-dev](https://www.linkedin.com/in/james-stanton-dev/)
