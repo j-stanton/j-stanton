@@ -12,7 +12,7 @@ I'm a data engineer in South Africa, working my way into AI engineering.
 
 - **ML and AI:** Python, PyTorch, TensorFlow/Keras, scikit-learn, LightGBM, TimesFM, LLMs via OpenRouter
 - **Web:** JavaScript, Node.js, Vue 3, React
-- **Infra:** Docker, MySQL, n8n
+- **Infra:** Docker, MySQL
 - **Once upon a time:** C++
 
 ### Things I've built
@@ -23,7 +23,7 @@ Can Google's TimesFM 2.5 predict ICU mortality, sepsis and acute kidney injury s
 
 **[superbru-f1-bot](https://github.com/j-stanton/superbru-f1-bot)**
 
-An LLM that makes my F1 predictions for me. It pulls sessions, results and standings from OpenF1 into MySQL (running in Docker), sends each race weekend to a model through OpenRouter for pole, top 10 and fastest lap, and scores the picks once the results are in. There's a Vue dashboard on top, and an n8n workflow keeps the data in sync.
+An LLM that makes my F1 predictions for me. It pulls sessions, results and standings from OpenF1 into MySQL (running in Docker), sends each race weekend to a model through OpenRouter for pole, top 10 and fastest lap, and scores the picks once the results are in. There's a Vue dashboard where I lock in a set of picks, and an hourly sync keeps the results up to date.
 
 **[nba-dimensionality-reduction](https://github.com/j-stanton/nba-dimensionality-reduction)**
 
